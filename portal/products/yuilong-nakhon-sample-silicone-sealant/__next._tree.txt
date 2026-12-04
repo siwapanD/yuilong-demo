@@ -1,0 +1,6 @@
+:HL["/yuilong-demo/_next/static/chunks/1rx70j054-fc8.css","style"]
+:HL["/yuilong-demo/_next/static/chunks/2k0ngnresq8sb.css","style"]
+:HL["/yuilong-demo/_next/static/chunks/0jnxg_-i-flv0.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"path","t":"oc","k":"portal/products/yuilong-nakhon-sample-silicone-sealant","s":[]},"h":96,"c":"$Q2"}]]
+0:{"b":"YN-z6QQmwKikxa1ljk1iW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
